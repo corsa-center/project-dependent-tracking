@@ -11,13 +11,13 @@
         "packageName": "zfp",
         "packageOwner": "llnl",
         "originUrl": "https://github.com/llnl/zfp",
-        "commitSha": "23335574d002e463f2ed28bce11b13a6829c96bb",
+        "commitSha": "e36d8d6d3f4e7d81138984442d56910d912f1c96",
         "depth": 0,
         "snippetPath": "",
-        "stars": 890,
-        "contributors": 43,
-        "commits": 1246,
-        "lastUpdate": "2026-10-27T10:25:31Z",
+        "stars": 895,
+        "contributors": 45,
+        "commits": 1279,
+        "lastUpdate": "2026-12-01T06:55:46Z",
         "latestRelease": "2017-09-29T22:03:35Z",
         "license": "BSD 3-Clause \"New\" or \"Revised\" License",
         "isFork": false,
@@ -26,7 +26,7 @@
           "title": "Fixed-Rate Compressed Floating-Point Arrays",
           "doi": "10.1109/TVCG.2014.2346458",
           "journal": "IEEE Transactions on Visualization and Computer Graphics",
-          "citations": 655,
+          "citations": 663,
           "url": "https://doi.org/10.1109/tvcg.2014.2346458"
         }
       }
