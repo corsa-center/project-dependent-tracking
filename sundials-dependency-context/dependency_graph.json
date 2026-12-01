@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "root": "llnl/sundials"
+  },
+  "nodes": [
+    {
+      "id": "llnl/sundials",
+      "label": "sundials",
+      "type": "library",
+      "data": {
+        "packageName": "sundials",
+        "packageOwner": "llnl",
+        "originUrl": "https://github.com/llnl/sundials",
+        "commitSha": "312fc0f3684f27209ca9dc9249d194436eb41a7a",
+        "depth": 0,
+        "snippetPath": "",
+        "stars": 713,
+        "contributors": 39,
+        "commits": 7179,
+        "lastUpdate": "2026-11-26T16:39:42Z",
+        "latestRelease": "2017-10-06T02:39:34Z",
+        "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "isFork": false,
+        "description": "Official development repository for SUNDIALS - a SUite of Nonlinear and DIfferential/ALgebraic equation Solvers. Pull requests are welcome for bug fixes and minor changes.",
+        "paper": null
+      }
+    }
+  ],
+  "edges": []
+}
