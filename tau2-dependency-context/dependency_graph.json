@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "root": "uo-oaciss/tau2"
+  },
+  "nodes": [
+    {
+      "id": "uo-oaciss/tau2",
+      "label": "tau2",
+      "type": "library",
+      "data": {
+        "packageName": "tau2",
+        "packageOwner": "uo-oaciss",
+        "originUrl": "https://github.com/uo-oaciss/tau2",
+        "commitSha": "931f3ea29da49508f967e24ce857473dcf54fbc0",
+        "depth": 0,
+        "snippetPath": "",
+        "stars": 49,
+        "contributors": 23,
+        "commits": 25411,
+        "lastUpdate": "2026-11-25T18:02:42Z",
+        "latestRelease": "",
+        "license": "Other",
+        "isFork": false,
+        "description": "TAU Performance System Public Mirror (Updated every night at midnight, USA Pacific Time)",
+        "paper": null
+      }
+    }
+  ],
+  "edges": []
+}
