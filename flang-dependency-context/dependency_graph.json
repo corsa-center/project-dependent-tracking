@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "root": "flang-compiler/flang"
+  },
+  "nodes": [
+    {
+      "id": "flang-compiler/flang",
+      "label": "flang",
+      "type": "library",
+      "data": {
+        "packageName": "flang",
+        "packageOwner": "flang-compiler",
+        "originUrl": "https://github.com/flang-compiler/flang",
+        "commitSha": "f7a5f1516ed86ec5dfc684d712a43c71b5d182c6",
+        "depth": 0,
+        "snippetPath": "",
+        "stars": 871,
+        "contributors": 56,
+        "commits": 2180,
+        "lastUpdate": "2026-12-01T02:11:48Z",
+        "latestRelease": "2018-06-12T10:27:55Z",
+        "license": "Other",
+        "isFork": false,
+        "description": "Flang is a Fortran language front-end designed for integration with LLVM.",
+        "paper": null
+      }
+    }
+  ],
+  "edges": []
+}
