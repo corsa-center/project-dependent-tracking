@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "root": "spack/spack"
+  },
+  "nodes": [
+    {
+      "id": "spack/spack",
+      "label": "spack",
+      "type": "library",
+      "data": {
+        "packageName": "spack",
+        "packageOwner": "spack",
+        "originUrl": "https://github.com/spack/spack",
+        "commitSha": "eb1c975907f4bd476e26da4b795a9d2ed3e53e97",
+        "depth": 0,
+        "snippetPath": "",
+        "stars": 5187,
+        "contributors": 1526,
+        "commits": 42478,
+        "lastUpdate": "2026-12-01T14:01:02Z",
+        "latestRelease": "2015-02-24T19:30:39Z",
+        "license": "Apache License 2.0",
+        "isFork": false,
+        "description": "A flexible package manager that supports multiple versions, configurations, platforms, and compilers.",
+        "paper": null
+      }
+    }
+  ],
+  "edges": []
+}
